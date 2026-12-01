@@ -52,7 +52,6 @@ flutter {
 }
 
 dependencies {
-    implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:$kotlin_version"
     implementation 'androidx.glance:glance-appwidget:1.1.0'
     implementation 'androidx.glance:glance-material3:1.1.0'
     implementation 'androidx.work:work-runtime-ktx:2.9.0'
