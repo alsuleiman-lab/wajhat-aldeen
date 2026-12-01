@@ -17,7 +17,7 @@ dependencies:
   # Location & Prayer Times
   geolocator: ^11.0.0
   geocoding: ^3.0.0
-  adhan: ^1.1.4
+  adhan: ^2.0.0+1
   
   # Database
   sqflite: ^2.3.2
