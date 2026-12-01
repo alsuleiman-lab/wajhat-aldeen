@@ -35,7 +35,7 @@ dependencies:
   device_info_plus: ^10.1.0
   
   # Hijri Calendar
-  hijri: ^2.0.1
+  hijri: ^3.0.1
   
   # Timezone
   timezone: ^0.9.4
