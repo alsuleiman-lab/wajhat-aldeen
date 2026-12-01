@@ -82,7 +82,7 @@ class AppSettings {
   final int hijriOffset; // -1, 0, or +1
 
   const AppSettings({
-    this.calculationMethod = CalculationMethod.muslimWorldLeague,
+    this.calculationMethod = CalculationMethod.muslim_world_league,
     this.madhab = Madhab.shafi,
     this.customFajrAngle,
     this.customIshaAngle,

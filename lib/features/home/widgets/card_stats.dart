@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../../core/constants/app_colors.dart';
 import '../../../core/utils/hijri_utils.dart';
+import '../../../core/widgets/gold_divider.dart';
 
 class CardStats extends StatelessWidget {
   final int batteryLevel;

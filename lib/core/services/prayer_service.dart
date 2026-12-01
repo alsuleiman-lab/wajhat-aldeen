@@ -21,13 +21,13 @@ class PrayerService extends ChangeNotifier {
   AppSettings get settings => _settings;
 
   static const Map<CalculationMethod, String> calculationMethodNames = {
-    CalculationMethod.muslimWorldLeague: 'رابطة العالم الإسلامي',
+    CalculationMethod.muslim_world_league: 'رابطة العالم الإسلامي',
     CalculationMethod.egyptian: 'الهيئة المصرية',
     CalculationMethod.karachi: 'جامعة العلوم الإسلامية كراتشي',
-    CalculationMethod.ummAlQura: 'أم القرى - السعودية',
+    CalculationMethod.umm_al_qura: 'أم القرى - السعودية',
     CalculationMethod.dubai: 'دبي',
-    CalculationMethod.moonsightingCommittee: 'لجنة رؤية الهلال',
-    CalculationMethod.northAmerica: 'أمريكا الشمالية - ISNA',
+    CalculationMethod.moon_sighting_committee: 'لجنة رؤية الهلال',
+    CalculationMethod.north_america: 'أمريكا الشمالية - ISNA',
     CalculationMethod.kuwait: 'الكويت',
     CalculationMethod.qatar: 'قطر',
     CalculationMethod.singapore: 'سنغافورة',

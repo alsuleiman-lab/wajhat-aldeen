@@ -151,7 +151,7 @@ class AppTextStyles {
         color: AppColors.textPrimary,
       );
 
-  static TextStyle get settingsSubtitle => const TextStyle(
+  static const TextStyle settingsSubtitle = TextStyle(
         fontFamily: fontUI,
         fontSize: 13,
         color: AppColors.textSecondary,

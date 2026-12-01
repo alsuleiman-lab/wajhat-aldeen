@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../../core/constants/app_colors.dart';
 import '../../../core/models/content_model.dart';
+import '../../../core/widgets/gold_divider.dart';
 
 class CardDhikr extends StatelessWidget {
   final DhikrModel? dhikr;
